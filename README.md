@@ -14,9 +14,6 @@ It can perform simple arithmetic operations like addition, subtraction, multipli
 - CSS
 - JavaScript
 
-#LIVE DEMO
-https://ankita1930.github.io/Calculator1/
-
 ## How to Run
 1. Download or clone the project  
 2. Open index.html in your browser  
@@ -33,3 +30,6 @@ https://ankita1930.github.io/Calculator1/
 
 ## Author
 Ankita Chavan
+
+## live link
+[https://ankita1930.github.io/Calculator1/]
