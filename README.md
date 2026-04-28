@@ -15,6 +15,7 @@ It can perform simple arithmetic operations like addition, subtraction, multipli
 - JavaScript
 
 #LIVE DEMO
+https://ankita1930.github.io/Calculator1/
 
 ## How to Run
 1. Download or clone the project  
